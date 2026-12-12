@@ -1,7 +1,5 @@
-# jemdoc: menu{MENU}{art.html}, notime, title{Art | Arindam Bose}
+# jemdoc: menu{MENU}{art.html}, notime, title{Art | Arindam Bose}, addjs{js/lightbox}
 = Art
-
-Newest first. Also on [https://www.instagram.com/iadambose/ Instagram].
 
 ~~~
 {}{raw}

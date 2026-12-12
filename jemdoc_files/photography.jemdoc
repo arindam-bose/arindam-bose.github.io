@@ -1,7 +1,5 @@
-# jemdoc: menu{MENU}{photography.html}, notime, title{Photography | Arindam Bose}
+# jemdoc: menu{MENU}{photography.html}, notime, title{Photography | Arindam Bose}, addjs{js/lightbox}
 = Photography
-
-Newest first. Also on [https://www.instagram.com/iadamsgallery/ Instagram].
 
 ~~~
 {}{raw}

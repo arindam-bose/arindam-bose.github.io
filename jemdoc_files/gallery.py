@@ -12,10 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 GALLERIES = [
-    # (page, image folder, page title, heading, instagram link)
-    ("art", "images/art", "Art", "Art", "https://www.instagram.com/iadambose/"),
-    ("photography", "images/photography", "Photography", "Photography",
-     "https://www.instagram.com/iadamsgallery/"),
+    # (page, image folder, page title, heading)
+    ("art", "images/art", "Art", "Art"),
+    ("photography", "images/photography", "Photography", "Photography"),
 ]
 
 NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})_(\d{2}-\d{2}-\d{2})_UTC(?:_(\d+))?\.(jpe?g|png|mp4)$", re.I)
@@ -45,12 +44,11 @@ def tile(folder, f, day, ext, label):
 
 
 def main():
-    for page, folder, title, heading, insta in GALLERIES:
+    for page, folder, title, heading in GALLERIES:
         lines = [
-            "# jemdoc: menu{MENU}{%s.html}, notime, title{%s | Arindam Bose}" % (page, title),
+            "# jemdoc: menu{MENU}{%s.html}, notime, title{%s | Arindam Bose}, "
+            "addjs{js/lightbox}" % (page, title),
             "= %s" % heading,
-            "",
-            "Newest first. Also on [%s Instagram]." % insta,
             "",
             "~~~",
             "{}{raw}",
