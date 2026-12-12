@@ -269,6 +269,19 @@ a.photo:hover img {
 	font-weight: 600;
 }
 
+/* Art and Photography: square Instagram-style tiles, four per row. */
+.photo-grid.gallery {
+	grid-template-columns: repeat(4, 1fr);
+	--frame: 1 / 1;
+}
+
+.photo video {
+	display: block;
+	width: 100%;
+	aspect-ratio: var(--frame, 3 / 4);
+	object-fit: cover;
+}
+
 @media screen and (max-width: 700px) {
 	.photo-grid {
 		grid-template-columns: repeat(2, 1fr);

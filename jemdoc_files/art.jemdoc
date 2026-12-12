@@ -1,0 +1,127 @@
+# jemdoc: menu{MENU}{art.html}, notime, title{Art | Arindam Bose}
+= Art
+
+Newest first. Also on [https://www.instagram.com/iadambose/ Instagram].
+
+~~~
+{}{raw}
+<div class="photo-grid gallery">
+<a class="photo" href="images/art/2021-08-24_23-58-51_UTC_1.jpg" title="24 Aug 2021"><img src="images/art/2021-08-24_23-58-51_UTC_1.jpg" alt="Art, 24 Aug 2021" loading="lazy" /></a>
+<a class="photo" href="images/art/2021-08-21_00-24-36_UTC.jpg" title="21 Aug 2021"><img src="images/art/2021-08-21_00-24-36_UTC.jpg" alt="Art, 21 Aug 2021" loading="lazy" /></a>
+<a class="photo" href="images/art/2021-06-30_23-50-08_UTC_1.jpg" title="30 Jun 2021"><img src="images/art/2021-06-30_23-50-08_UTC_1.jpg" alt="Art, 30 Jun 2021" loading="lazy" /></a>
+<a class="photo" href="images/art/2021-06-30_23-50-08_UTC_2.jpg" title="30 Jun 2021"><img src="images/art/2021-06-30_23-50-08_UTC_2.jpg" alt="Art, 30 Jun 2021" loading="lazy" /></a>
+<a class="photo" href="images/art/2021-01-01_21-07-20_UTC.jpg" title="1 Jan 2021"><img src="images/art/2021-01-01_21-07-20_UTC.jpg" alt="Art, 1 Jan 2021" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-12-25_18-02-20_UTC.jpg" title="25 Dec 2020"><img src="images/art/2020-12-25_18-02-20_UTC.jpg" alt="Art, 25 Dec 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-12-20_23-33-28_UTC_1.jpg" title="20 Dec 2020"><img src="images/art/2020-12-20_23-33-28_UTC_1.jpg" alt="Art, 20 Dec 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-12-20_23-33-28_UTC_2.jpg" title="20 Dec 2020"><img src="images/art/2020-12-20_23-33-28_UTC_2.jpg" alt="Art, 20 Dec 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-10-18_19-35-08_UTC.jpg" title="18 Oct 2020"><img src="images/art/2020-10-18_19-35-08_UTC.jpg" alt="Art, 18 Oct 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-06-28_00-13-06_UTC.jpg" title="28 Jun 2020"><img src="images/art/2020-06-28_00-13-06_UTC.jpg" alt="Art, 28 Jun 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-06-22_00-11-19_UTC.jpg" title="22 Jun 2020"><img src="images/art/2020-06-22_00-11-19_UTC.jpg" alt="Art, 22 Jun 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-06-21_02-32-25_UTC.jpg" title="21 Jun 2020"><img src="images/art/2020-06-21_02-32-25_UTC.jpg" alt="Art, 21 Jun 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-05-25_19-14-51_UTC.jpg" title="25 May 2020"><img src="images/art/2020-05-25_19-14-51_UTC.jpg" alt="Art, 25 May 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-05-13_17-53-16_UTC.jpg" title="13 May 2020"><img src="images/art/2020-05-13_17-53-16_UTC.jpg" alt="Art, 13 May 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-24_16-49-05_UTC.jpg" title="24 Apr 2020"><img src="images/art/2020-04-24_16-49-05_UTC.jpg" alt="Art, 24 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-15_19-31-13_UTC.jpg" title="15 Apr 2020"><img src="images/art/2020-04-15_19-31-13_UTC.jpg" alt="Art, 15 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-09_18-10-50_UTC_1.jpg" title="9 Apr 2020"><img src="images/art/2020-04-09_18-10-50_UTC_1.jpg" alt="Art, 9 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-09_18-10-50_UTC_2.jpg" title="9 Apr 2020"><img src="images/art/2020-04-09_18-10-50_UTC_2.jpg" alt="Art, 9 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-09_18-10-50_UTC_3.jpg" title="9 Apr 2020"><img src="images/art/2020-04-09_18-10-50_UTC_3.jpg" alt="Art, 9 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-09_18-10-50_UTC_4.jpg" title="9 Apr 2020"><img src="images/art/2020-04-09_18-10-50_UTC_4.jpg" alt="Art, 9 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-08_00-31-02_UTC.jpg" title="8 Apr 2020"><img src="images/art/2020-04-08_00-31-02_UTC.jpg" alt="Art, 8 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-04_01-09-40_UTC.jpg" title="4 Apr 2020"><img src="images/art/2020-04-04_01-09-40_UTC.jpg" alt="Art, 4 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-04-02_22-44-04_UTC.jpg" title="2 Apr 2020"><img src="images/art/2020-04-02_22-44-04_UTC.jpg" alt="Art, 2 Apr 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-03-27_22-41-32_UTC.jpg" title="27 Mar 2020"><img src="images/art/2020-03-27_22-41-32_UTC.jpg" alt="Art, 27 Mar 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2020-03-25_21-59-13_UTC.jpg" title="25 Mar 2020"><img src="images/art/2020-03-25_21-59-13_UTC.jpg" alt="Art, 25 Mar 2020" loading="lazy" /></a>
+<a class="photo" href="images/art/2018-03-01_05-58-52_UTC.jpg" title="1 Mar 2018"><img src="images/art/2018-03-01_05-58-52_UTC.jpg" alt="Art, 1 Mar 2018" loading="lazy" /></a>
+<a class="photo" href="images/art/2018-01-27_22-20-39_UTC_1.jpg" title="27 Jan 2018"><img src="images/art/2018-01-27_22-20-39_UTC_1.jpg" alt="Art, 27 Jan 2018" loading="lazy" /></a>
+<a class="photo" href="images/art/2018-01-15_07-52-23_UTC.mp4" title="15 Jan 2018"><video src="images/art/2018-01-15_07-52-23_UTC.mp4#t=0.1" muted playsinline preload="metadata"></video></a>
+<a class="photo" href="images/art/2018-01-13_02-04-27_UTC.jpg" title="13 Jan 2018"><img src="images/art/2018-01-13_02-04-27_UTC.jpg" alt="Art, 13 Jan 2018" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-12-29_11-20-58_UTC.jpg" title="29 Dec 2017"><img src="images/art/2017-12-29_11-20-58_UTC.jpg" alt="Art, 29 Dec 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-12-21_01-48-10_UTC.jpg" title="21 Dec 2017"><img src="images/art/2017-12-21_01-48-10_UTC.jpg" alt="Art, 21 Dec 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-12-19_03-33-54_UTC_1.jpg" title="19 Dec 2017"><img src="images/art/2017-12-19_03-33-54_UTC_1.jpg" alt="Art, 19 Dec 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-12-19_03-33-54_UTC_2.jpg" title="19 Dec 2017"><img src="images/art/2017-12-19_03-33-54_UTC_2.jpg" alt="Art, 19 Dec 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-12-19_03-33-54_UTC_3.jpg" title="19 Dec 2017"><img src="images/art/2017-12-19_03-33-54_UTC_3.jpg" alt="Art, 19 Dec 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-11-30_01-49-03_UTC_1.jpg" title="30 Nov 2017"><img src="images/art/2017-11-30_01-49-03_UTC_1.jpg" alt="Art, 30 Nov 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-11-30_01-49-03_UTC_2.jpg" title="30 Nov 2017"><img src="images/art/2017-11-30_01-49-03_UTC_2.jpg" alt="Art, 30 Nov 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-11-28_22-51-51_UTC_1.jpg" title="28 Nov 2017"><img src="images/art/2017-11-28_22-51-51_UTC_1.jpg" alt="Art, 28 Nov 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-11-28_22-51-51_UTC_2.jpg" title="28 Nov 2017"><img src="images/art/2017-11-28_22-51-51_UTC_2.jpg" alt="Art, 28 Nov 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-10-28_14-48-06_UTC.jpg" title="28 Oct 2017"><img src="images/art/2017-10-28_14-48-06_UTC.jpg" alt="Art, 28 Oct 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-10-05_04-35-39_UTC.jpg" title="5 Oct 2017"><img src="images/art/2017-10-05_04-35-39_UTC.jpg" alt="Art, 5 Oct 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-09-17_00-03-21_UTC.jpg" title="17 Sep 2017"><img src="images/art/2017-09-17_00-03-21_UTC.jpg" alt="Art, 17 Sep 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-08-17_01-36-24_UTC.jpg" title="17 Aug 2017"><img src="images/art/2017-08-17_01-36-24_UTC.jpg" alt="Art, 17 Aug 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-08-08_02-22-21_UTC.jpg" title="8 Aug 2017"><img src="images/art/2017-08-08_02-22-21_UTC.jpg" alt="Art, 8 Aug 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-07-20_18-51-51_UTC.jpg" title="20 Jul 2017"><img src="images/art/2017-07-20_18-51-51_UTC.jpg" alt="Art, 20 Jul 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-07-13_05-12-35_UTC_1.jpg" title="13 Jul 2017"><img src="images/art/2017-07-13_05-12-35_UTC_1.jpg" alt="Art, 13 Jul 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-07-10_04-12-47_UTC.jpg" title="10 Jul 2017"><img src="images/art/2017-07-10_04-12-47_UTC.jpg" alt="Art, 10 Jul 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-30_16-13-11_UTC.jpg" title="30 Jun 2017"><img src="images/art/2017-06-30_16-13-11_UTC.jpg" alt="Art, 30 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-26_04-02-06_UTC.jpg" title="26 Jun 2017"><img src="images/art/2017-06-26_04-02-06_UTC.jpg" alt="Art, 26 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-22_06-00-55_UTC.jpg" title="22 Jun 2017"><img src="images/art/2017-06-22_06-00-55_UTC.jpg" alt="Art, 22 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-18_23-18-39_UTC.jpg" title="18 Jun 2017"><img src="images/art/2017-06-18_23-18-39_UTC.jpg" alt="Art, 18 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-14_03-28-34_UTC.jpg" title="14 Jun 2017"><img src="images/art/2017-06-14_03-28-34_UTC.jpg" alt="Art, 14 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-11_12-14-09_UTC.jpg" title="11 Jun 2017"><img src="images/art/2017-06-11_12-14-09_UTC.jpg" alt="Art, 11 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-11_12-14-09_UTC_1.mp4" title="11 Jun 2017"><video src="images/art/2017-06-11_12-14-09_UTC_1.mp4#t=0.1" muted playsinline preload="metadata"></video></a>
+<a class="photo" href="images/art/2017-06-10_20-51-21_UTC.jpg" title="10 Jun 2017"><img src="images/art/2017-06-10_20-51-21_UTC.jpg" alt="Art, 10 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-10_20-49-20_UTC.jpg" title="10 Jun 2017"><img src="images/art/2017-06-10_20-49-20_UTC.jpg" alt="Art, 10 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-10_20-47-40_UTC.jpg" title="10 Jun 2017"><img src="images/art/2017-06-10_20-47-40_UTC.jpg" alt="Art, 10 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-10_20-43-24_UTC.jpg" title="10 Jun 2017"><img src="images/art/2017-06-10_20-43-24_UTC.jpg" alt="Art, 10 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-10_20-38-55_UTC.jpg" title="10 Jun 2017"><img src="images/art/2017-06-10_20-38-55_UTC.jpg" alt="Art, 10 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-05_01-06-46_UTC_1.jpg" title="5 Jun 2017"><img src="images/art/2017-06-05_01-06-46_UTC_1.jpg" alt="Art, 5 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-05_01-06-46_UTC_2.jpg" title="5 Jun 2017"><img src="images/art/2017-06-05_01-06-46_UTC_2.jpg" alt="Art, 5 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-05_01-06-46_UTC_3.jpg" title="5 Jun 2017"><img src="images/art/2017-06-05_01-06-46_UTC_3.jpg" alt="Art, 5 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-05_01-06-46_UTC_4.jpg" title="5 Jun 2017"><img src="images/art/2017-06-05_01-06-46_UTC_4.jpg" alt="Art, 5 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-05_01-06-46_UTC_5.jpg" title="5 Jun 2017"><img src="images/art/2017-06-05_01-06-46_UTC_5.jpg" alt="Art, 5 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-06-05_01-06-46_UTC_6.jpg" title="5 Jun 2017"><img src="images/art/2017-06-05_01-06-46_UTC_6.jpg" alt="Art, 5 Jun 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-05-23_04-20-39_UTC.jpg" title="23 May 2017"><img src="images/art/2017-05-23_04-20-39_UTC.jpg" alt="Art, 23 May 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-05-23_04-20-39_UTC_1.jpg" title="23 May 2017"><img src="images/art/2017-05-23_04-20-39_UTC_1.jpg" alt="Art, 23 May 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-05-16_06-01-42_UTC.jpg" title="16 May 2017"><img src="images/art/2017-05-16_06-01-42_UTC.jpg" alt="Art, 16 May 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-05-02_06-03-30_UTC.jpg" title="2 May 2017"><img src="images/art/2017-05-02_06-03-30_UTC.jpg" alt="Art, 2 May 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-04-20_05-32-03_UTC_1.jpg" title="20 Apr 2017"><img src="images/art/2017-04-20_05-32-03_UTC_1.jpg" alt="Art, 20 Apr 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-04-17_20-45-48_UTC.jpg" title="17 Apr 2017"><img src="images/art/2017-04-17_20-45-48_UTC.jpg" alt="Art, 17 Apr 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-04-16_02-22-47_UTC.jpg" title="16 Apr 2017"><img src="images/art/2017-04-16_02-22-47_UTC.jpg" alt="Art, 16 Apr 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-02-22_23-36-51_UTC.jpg" title="22 Feb 2017"><img src="images/art/2017-02-22_23-36-51_UTC.jpg" alt="Art, 22 Feb 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-02-17_07-27-15_UTC.jpg" title="17 Feb 2017"><img src="images/art/2017-02-17_07-27-15_UTC.jpg" alt="Art, 17 Feb 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-02-15_21-28-52_UTC.jpg" title="15 Feb 2017"><img src="images/art/2017-02-15_21-28-52_UTC.jpg" alt="Art, 15 Feb 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-02-10_04-41-36_UTC.jpg" title="10 Feb 2017"><img src="images/art/2017-02-10_04-41-36_UTC.jpg" alt="Art, 10 Feb 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-01-27_01-36-28_UTC.jpg" title="27 Jan 2017"><img src="images/art/2017-01-27_01-36-28_UTC.jpg" alt="Art, 27 Jan 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-01-23_21-57-14_UTC.jpg" title="23 Jan 2017"><img src="images/art/2017-01-23_21-57-14_UTC.jpg" alt="Art, 23 Jan 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-01-13_21-30-17_UTC.jpg" title="13 Jan 2017"><img src="images/art/2017-01-13_21-30-17_UTC.jpg" alt="Art, 13 Jan 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2017-01-01_17-03-53_UTC.jpg" title="1 Jan 2017"><img src="images/art/2017-01-01_17-03-53_UTC.jpg" alt="Art, 1 Jan 2017" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-29_14-59-15_UTC.jpg" title="29 Dec 2016"><img src="images/art/2016-12-29_14-59-15_UTC.jpg" alt="Art, 29 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-26_18-47-34_UTC.jpg" title="26 Dec 2016"><img src="images/art/2016-12-26_18-47-34_UTC.jpg" alt="Art, 26 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-23_02-32-09_UTC.jpg" title="23 Dec 2016"><img src="images/art/2016-12-23_02-32-09_UTC.jpg" alt="Art, 23 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-20_01-26-09_UTC.jpg" title="20 Dec 2016"><img src="images/art/2016-12-20_01-26-09_UTC.jpg" alt="Art, 20 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-17_14-23-13_UTC.jpg" title="17 Dec 2016"><img src="images/art/2016-12-17_14-23-13_UTC.jpg" alt="Art, 17 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-16_05-45-31_UTC.jpg" title="16 Dec 2016"><img src="images/art/2016-12-16_05-45-31_UTC.jpg" alt="Art, 16 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-14_05-55-54_UTC.jpg" title="14 Dec 2016"><img src="images/art/2016-12-14_05-55-54_UTC.jpg" alt="Art, 14 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-09_02-05-35_UTC.jpg" title="9 Dec 2016"><img src="images/art/2016-12-09_02-05-35_UTC.jpg" alt="Art, 9 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-09_00-34-27_UTC.jpg" title="9 Dec 2016"><img src="images/art/2016-12-09_00-34-27_UTC.jpg" alt="Art, 9 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-04_21-25-40_UTC.jpg" title="4 Dec 2016"><img src="images/art/2016-12-04_21-25-40_UTC.jpg" alt="Art, 4 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-03_08-43-26_UTC.jpg" title="3 Dec 2016"><img src="images/art/2016-12-03_08-43-26_UTC.jpg" alt="Art, 3 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-12-01_05-51-56_UTC.jpg" title="1 Dec 2016"><img src="images/art/2016-12-01_05-51-56_UTC.jpg" alt="Art, 1 Dec 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-28_05-04-54_UTC.jpg" title="28 Nov 2016"><img src="images/art/2016-11-28_05-04-54_UTC.jpg" alt="Art, 28 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-27_03-12-11_UTC.jpg" title="27 Nov 2016"><img src="images/art/2016-11-27_03-12-11_UTC.jpg" alt="Art, 27 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-27_03-08-10_UTC.jpg" title="27 Nov 2016"><img src="images/art/2016-11-27_03-08-10_UTC.jpg" alt="Art, 27 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-26_09-29-51_UTC.jpg" title="26 Nov 2016"><img src="images/art/2016-11-26_09-29-51_UTC.jpg" alt="Art, 26 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-23_03-36-36_UTC.jpg" title="23 Nov 2016"><img src="images/art/2016-11-23_03-36-36_UTC.jpg" alt="Art, 23 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-23_03-33-17_UTC.jpg" title="23 Nov 2016"><img src="images/art/2016-11-23_03-33-17_UTC.jpg" alt="Art, 23 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-19_05-26-38_UTC.jpg" title="19 Nov 2016"><img src="images/art/2016-11-19_05-26-38_UTC.jpg" alt="Art, 19 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-19_05-20-56_UTC.jpg" title="19 Nov 2016"><img src="images/art/2016-11-19_05-20-56_UTC.jpg" alt="Art, 19 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-12_02-36-40_UTC.jpg" title="12 Nov 2016"><img src="images/art/2016-11-12_02-36-40_UTC.jpg" alt="Art, 12 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-12_02-26-38_UTC.jpg" title="12 Nov 2016"><img src="images/art/2016-11-12_02-26-38_UTC.jpg" alt="Art, 12 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-07_07-02-27_UTC.jpg" title="7 Nov 2016"><img src="images/art/2016-11-07_07-02-27_UTC.jpg" alt="Art, 7 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-05_15-27-25_UTC.jpg" title="5 Nov 2016"><img src="images/art/2016-11-05_15-27-25_UTC.jpg" alt="Art, 5 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-05_15-26-10_UTC.jpg" title="5 Nov 2016"><img src="images/art/2016-11-05_15-26-10_UTC.jpg" alt="Art, 5 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-05_15-19-14_UTC.jpg" title="5 Nov 2016"><img src="images/art/2016-11-05_15-19-14_UTC.jpg" alt="Art, 5 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-03_00-35-21_UTC.jpg" title="3 Nov 2016"><img src="images/art/2016-11-03_00-35-21_UTC.jpg" alt="Art, 3 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-11-01_00-26-32_UTC.jpg" title="1 Nov 2016"><img src="images/art/2016-11-01_00-26-32_UTC.jpg" alt="Art, 1 Nov 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-29_22-34-57_UTC.jpg" title="29 Oct 2016"><img src="images/art/2016-10-29_22-34-57_UTC.jpg" alt="Art, 29 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-25_06-36-39_UTC.jpg" title="25 Oct 2016"><img src="images/art/2016-10-25_06-36-39_UTC.jpg" alt="Art, 25 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-20_01-55-42_UTC.jpg" title="20 Oct 2016"><img src="images/art/2016-10-20_01-55-42_UTC.jpg" alt="Art, 20 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-18_05-42-58_UTC.jpg" title="18 Oct 2016"><img src="images/art/2016-10-18_05-42-58_UTC.jpg" alt="Art, 18 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-15_15-59-32_UTC.jpg" title="15 Oct 2016"><img src="images/art/2016-10-15_15-59-32_UTC.jpg" alt="Art, 15 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-08_00-37-36_UTC.jpg" title="8 Oct 2016"><img src="images/art/2016-10-08_00-37-36_UTC.jpg" alt="Art, 8 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-04_01-31-22_UTC.jpg" title="4 Oct 2016"><img src="images/art/2016-10-04_01-31-22_UTC.jpg" alt="Art, 4 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-10-01_14-19-03_UTC.jpg" title="1 Oct 2016"><img src="images/art/2016-10-01_14-19-03_UTC.jpg" alt="Art, 1 Oct 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-09-28_14-43-20_UTC.jpg" title="28 Sep 2016"><img src="images/art/2016-09-28_14-43-20_UTC.jpg" alt="Art, 28 Sep 2016" loading="lazy" /></a>
+<a class="photo" href="images/art/2016-09-26_01-49-47_UTC.jpg" title="26 Sep 2016"><img src="images/art/2016-09-26_01-49-47_UTC.jpg" alt="Art, 26 Sep 2016" loading="lazy" /></a>
+</div>
+~~~
