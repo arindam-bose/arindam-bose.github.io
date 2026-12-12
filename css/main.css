@@ -82,9 +82,11 @@ div#layout-menu {
 	height: calc(100% - 97px);
 	min-width: 280px;
 	position: fixed;
+	right: 0;
+	z-index: 100;
 	overflow: scroll;
 	background: #f6f8fa;
-	border-right: 0.8px solid #e1e4e8;
+	border-left: 0.8px solid #e1e4e8;
 }
 
 #layout-menu a {
@@ -96,7 +98,7 @@ div#layout-menu {
 div#layout-content-container {
 	width: calc(100vw - 280.8px);
 	min-height: calc(100vh - 70px);
-	margin-left: 280.8px;
+	margin-right: 280.8px;
 	background: none;
 	text-align: left;
 	display: inline-block;
@@ -562,13 +564,12 @@ div#layout-menu-container .closebtn:hover {
 		transition: 0.5s;
 		min-width: 0px;
 		width: 0px;
-		box-shadow: 8px 0px 10px 0 rgba(0, 0, 0, 0.3);
+		box-shadow: -8px 0px 10px 0 rgba(0, 0, 0, 0.3);
 		border: none;
 		/*position: fixed;*/
 	}
 	div#layout-content-container {
-		transition: margin-left .5s;
-		margin-left:0px;
+		margin-right: 0px;
 		width: 100%;
 	}
 	div#main{

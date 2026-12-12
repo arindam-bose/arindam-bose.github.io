@@ -87,20 +87,10 @@ Powered by <a href="https://github.com/szl2/jemdoc-new-design" target="blank">je
 function openNav() {
     if (window.innerWidth <= 1200) {
         document.getElementById("layout-menu").style.width = "280px";
-        document.getElementById("layout-content-container").style.marginLeft = "280.8px";
-        document.getElementById("layout-content-container").style.position = "fixed";
     }
 }
 function closeNav() {
-    if (window.innerWidth <= 1200) {
-        document.getElementById("layout-menu").style.width = "0";
-        document.getElementById("layout-content-container").style.position = "static";
-        document.getElementById("layout-content-container").style.marginLeft = "0px";
-        setInterval(
-            function(){ location.reload() },
-            500
-        );
-    }
+    document.getElementById("layout-menu").style.width = "";
 }
 </script>
 </body>
