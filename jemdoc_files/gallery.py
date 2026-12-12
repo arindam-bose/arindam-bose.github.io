@@ -2,7 +2,8 @@
 """Write the gallery pages (art.jemdoc, photography.jemdoc) from the image folders.
 
 Files are named like 2016-09-26_01-49-47_UTC.jpg or ..._UTC_2.jpg (Instagram
-export). Posts are listed newest first; photos within one post keep their order.
+export). Files sharing a timestamp are one post: the page shows one tile per
+post (newest first) with a count badge, and the lightbox steps through every photo.
 """
 import os
 import re
@@ -20,27 +21,38 @@ GALLERIES = [
 NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})_(\d{2}-\d{2}-\d{2})_UTC(?:_(\d+))?\.(jpe?g|png|mp4)$", re.I)
 
 
-def entries(folder):
-    items = []
+def posts(folder):
+    """Group files into posts (same timestamp = one Instagram post), newest first."""
+    groups = {}
     for f in os.listdir(os.path.join(ROOT, folder)):
         m = NAME.match(f)
         if not m:
             continue
         day, time, part, ext = m.groups()
-        items.append((day + time, int(part or 0), f, day, ext.lower()))
-    # Newest post first, then the post's photos in their own order.
-    items.sort(key=lambda e: (-int(e[0].replace("-", "")), e[1]))
-    return items
+        groups.setdefault(day + "_" + time, []).append((int(part or 0), f, day, ext.lower()))
+    return [sorted(groups[k]) for k in sorted(groups, reverse=True)]
 
 
-def tile(folder, f, day, ext, label):
+def tile(folder, f, day, ext, label, n, total):
+    """One link. The first photo of a post is its visible cover; the rest are
+    hidden on the page but still reachable in the lightbox."""
     src = "%s/%s" % (folder, f)
     date = datetime.strptime(day, "%Y-%m-%d").strftime("%-d %b %Y")
+    cls, extra = "photo", ""
+    if total > 1:
+        extra = ' data-part="%d / %d"' % (n, total)
+        if n == 1:
+            cls += " group"
+            extra += ' data-count="%d"' % total
+        else:
+            extra += " hidden"
+    attrs = 'class="%s" href="%s" title="%s"%s' % (cls, src, date, extra)
+    if n > 1:  # Hidden: nothing to load until the lightbox opens it.
+        return "<a %s></a>" % attrs
     if ext == "mp4":
-        return ('<a class="photo" href="%s" title="%s"><video src="%s#t=0.1" muted '
-                'playsinline preload="metadata"></video></a>' % (src, date, src))
-    return ('<a class="photo" href="%s" title="%s"><img src="%s" alt="%s, %s" '
-            'loading="lazy" /></a>' % (src, date, src, label, date))
+        return ('<a %s><video src="%s#t=0.1" muted playsinline preload="metadata">'
+                '</video></a>' % (attrs, src))
+    return '<a %s><img src="%s" alt="%s, %s" loading="lazy" /></a>' % (attrs, src, label, date)
 
 
 def main():
@@ -54,7 +66,9 @@ def main():
             "{}{raw}",
             '<div class="photo-grid gallery">',
         ]
-        lines += [tile(folder, f, day, ext, title) for _, _, f, day, ext in entries(folder)]
+        for post in posts(folder):
+            for n, (_, f, day, ext) in enumerate(post, 1):
+                lines.append(tile(folder, f, day, ext, title, n, len(post)))
         lines += ["</div>", "~~~", ""]
         with open(os.path.join(HERE, page + ".jemdoc"), "w") as out:
             out.write("\n".join(lines))

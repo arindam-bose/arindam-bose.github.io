@@ -47,13 +47,14 @@
 			el.playsInline = true;
 		} else {
 			el = document.createElement("img");
-			var thumb = a.querySelector("img");
-			el.alt = thumb ? thumb.alt : "";
+			var thumb = tiles.filter(function (t) { return t.title === a.title && t.querySelector("img"); })[0];
+			el.alt = thumb ? thumb.querySelector("img").alt : "";
 		}
 		el.src = src;
 		stage.innerHTML = "";
 		stage.appendChild(el);
-		caption.textContent = a.title || "";
+		caption.textContent = (a.title || "") +
+			(a.dataset.part ? "  \u00b7  photo " + a.dataset.part.replace(" / ", " of ") : "");
 		counter.textContent = (index + 1) + " / " + tiles.length;
 		// Warm the cache for the neighbours so stepping feels instant.
 		[index - 1, index + 1].forEach(function (j) {
