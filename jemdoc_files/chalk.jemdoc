@@ -1,9 +1,9 @@
-# jemdoc: menu{MENU}{hidden.html}, notime, title{Chalk Sculpting | Arindam Bose}
+# jemdoc: menu{MENU}{hidden.html}, notime, title{Chalk Sculpting | Arindam Bose}, addjs{js/lightbox}
 = Amateur Chalk Sculpting
 
 ~~~
 {}{raw}
-<div class="photo-grid">
+<div class="photo-grid" data-lightbox="">
 <a class="photo wide" href="images/chalk/chalk_9.jpg"><img src="images/chalk/chalk_9.jpg" alt="Chalk chess pieces" loading="lazy" /></a>
 <a class="photo" href="images/chalk/chalk_1.jpg"><img src="images/chalk/chalk_1.jpg" alt="Chalk sculpture 1" loading="lazy" /></a>
 <a class="photo" href="images/chalk/chalk_2.jpg"><img src="images/chalk/chalk_2.jpg" alt="Chalk sculpture 2" loading="lazy" /></a>

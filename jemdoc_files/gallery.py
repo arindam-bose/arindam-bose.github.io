@@ -64,7 +64,7 @@ def main():
             "",
             "~~~",
             "{}{raw}",
-            '<div class="photo-grid gallery">',
+            '<div class="photo-grid gallery" data-lightbox="">',
         ]
         for post in posts(folder):
             for n, (_, f, day, ext) in enumerate(post, 1):

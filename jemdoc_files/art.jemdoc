@@ -3,7 +3,7 @@
 
 ~~~
 {}{raw}
-<div class="photo-grid gallery">
+<div class="photo-grid gallery" data-lightbox="">
 <a class="photo" href="images/art/2021-08-24_23-58-51_UTC.jpg" title="24 Aug 2021"><img src="images/art/2021-08-24_23-58-51_UTC.jpg" alt="Art, 24 Aug 2021" loading="lazy" /></a>
 <a class="photo" href="images/art/2021-08-21_00-24-36_UTC.jpg" title="21 Aug 2021"><img src="images/art/2021-08-21_00-24-36_UTC.jpg" alt="Art, 21 Aug 2021" loading="lazy" /></a>
 <a class="photo group" href="images/art/2021-06-30_23-50-08_UTC_1.jpg" title="30 Jun 2021" data-part="1 / 2" data-count="2"><img src="images/art/2021-06-30_23-50-08_UTC_1.jpg" alt="Art, 30 Jun 2021" loading="lazy" /></a>

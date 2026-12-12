@@ -1,9 +1,9 @@
-# jemdoc: menu{MENU}{hidden.html}, notime, title{Wood Work | Arindam Bose}
+# jemdoc: menu{MENU}{hidden.html}, notime, title{Wood Work | Arindam Bose}, addjs{js/lightbox}
 = Amateur Wood Work
 
 ~~~
 {}{raw}
-<div class="card-grid woodwork">
+<div class="card-grid woodwork" data-lightbox="">
 <section class="card">
 <h3>Hiking Stick 1</h3>
 <div class="card-photos">
