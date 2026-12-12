@@ -63,8 +63,16 @@
 		});
 	}
 
+	// A hidden photo in a multi-photo post has no thumbnail: borrow the alt text
+	// of its post's cover (same title), e.g. "Art, 30 Jun 2021".
 	function alt(a) {
 		var img = a.querySelector("img");
+		if (!img && a.title) {
+			var cover = tiles.filter(function (t) {
+				return t.title === a.title && t.querySelector("img");
+			})[0];
+			img = cover && cover.querySelector("img");
+		}
 		return (img && img.alt) || a.title || "";
 	}
 
